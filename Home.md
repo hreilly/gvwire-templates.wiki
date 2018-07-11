@@ -1,0 +1,1 @@
+The GV Wire email templates were developed for use with ActiveCampaign and designed to function in as many email clients as possible. They include progressive enhancements, like web fonts and responsive images, and are constantly evolving as email clients continue to modernize.
